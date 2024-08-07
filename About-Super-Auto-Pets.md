@@ -6,7 +6,7 @@ Super Auto Pets is an auto-battler, where players pit their teams of (at most 5)
 In the battle phase, players have no direct input on the outcome (hence the name <u>auto</u>-battler). The pets at the front of each team attack each other, until one or both teams are entirely fainted.
 
 ## Shop
-In the shop phase, players can buy and sell pets, buy food, or rearrange and combine pets on their team. In addition, rolling the shop randomizes shop items. Players may freeze items in the shop to prevent them from being rolled or otherwise removed when a turn begins.
+In the shop phase, players have 10 gold to buy and sell pets, buy food, or rearrange and combine pets on their team. In addition, rolling the shop randomizes shop items. Players may freeze items in the shop to prevent them from being rolled or otherwise removed when a turn begins.
 
 ## Animals
 All pets have attack (👊) and health (💖), which tends to directly correlate to their success in battle. Battles consist of the front-most pet on each team attacking each other, dealing damage to the other's health equal to their own attack value.
