@@ -1,4 +1,4 @@
-### Disclaimer
+# Disclaimer
 My recreation is not perfect, and the specific areas of imperfection can be found below. For those inexperienced with the official Super Auto Pets (SAP), mine will technically be functional, but these differences are worth noting.
 
 * Pets
