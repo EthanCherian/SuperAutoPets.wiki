@@ -26,6 +26,8 @@ Food may be purchased at the stated cost. Most food costs 3 gold, and any food w
 
 Foods either provide stat boosts to pet(s) or provide a perk to aid the pet in battle. Certain stat boosting foods are "distributed" among several random pets. Perks, rather than increasing the raw stats of a pet, provide an effect in battle, such as reducing incoming damage or increasing the pet's damage dealt.
 
+For specific details on the various obtainable foods, [see my Wiki](https://github.com/EthanCherian/SuperAutoPets/wiki/Wiki#foods).
+
 #### Freezing Items
 Freezing pets and/or foods in the shop prevents them from being removed from the shop unless purchased or unfrozen. Frozen items *do not* get randomized at the start of a new turn or when rolling the shop.
 
@@ -37,3 +39,5 @@ Upon ending their turn, pet abilities with an "end of turn" trigger activate, an
 
 ### Battle
 The front-most pet of each team attack each other, dealing damage to the opposition equal to their own attack. Pet abilities trigger accordingly, including at the start of battle.
+
+To learn more about the pets and what they do, [consult my Wiki](https://github.com/EthanCherian/SuperAutoPets/wiki/Wiki#pets).
