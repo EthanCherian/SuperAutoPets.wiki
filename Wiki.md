@@ -1,9 +1,9 @@
+Stats (and stat boosts) are generally shown in the form `<attack>/<health>` or `+<attack>/+<health` for simplicity, when both attack and health are relevant.
+
 # Pets
 Below are the abilities and base stats of all pets that can be purchased in the shop. Ability descriptions show upgraded abilities at higher levels using arrowheads (`>`).
 
 For example, a level 1 duck will give shop pets 1 health, level 2 will give 2 health, and level 3 will give 3 health.
-
-Stats (and stat boosts) are generally shown in the form `<attack>/<health>` or `+<attack>/+<health` for simplicity, when both attack and health are relevant. 
 
 Astute viewers may notice that some icons don't actually match the animal's name. Unfortunately, this is a limitation on Windows, so I had to make do with the closest I could find.
 
@@ -72,6 +72,15 @@ Astute viewers may notice that some icons don't actually match the animal's name
 
 ## Other Pets
 Some pets can not be purchased and can only appear by other means. The details thereof can be seen here:
+| Name | Icon | How to Obtain | Effect(s) |
+|------|------|---------------|-----------|
+| zombie cricket | 🐞 | Summoned when a Cricket 🦗 faints | None |
+| dirty rat | 🐁 | Summoned when a Rat 🐀 faints | Summoned on enemy team |
+| ram | 🐏 | Summoned when a Sheep 🐑 faints | None |
+| bus | 🚌 | Summoned when a Deer 🦌 faints | Has an inherent Chili 🌶 perk |
+| chick | 🐤 | Summoned when a Rooster 🐓 faints | Attack 👊 scales with Rooster |
+| zombie fly | 🐽 | Summoned when a pet faints, and a friendly Fly 🦇 is present | None
+| bee | 🐝 | Summoned when a pet with the Honey 🍯 perk faints | None
 
 # Foods
 Below are the details of all foods available for purchase in the shop.
@@ -97,3 +106,11 @@ Below are the details of all foods available for purchase in the shop.
 
 ## Other Foods
 Some foods and perks cannot be purchased in the shop; these are outlined below.
+| Name | Icon | How to Obtain | Effect(s) |
+|------|------|---------------|-----------|
+| bread crumbs | 🍞 | Stocked when a Pigeon 🕊 is sold | Give a pet +1 attack 👊 |
+| better apple | 🍎✨ | Stocked when a level 2 Worm 🐛 is present at the start of turn | Give a pet +2/+2 |
+| best apple | 🍎✨✨ | Stocked when a level 3 Worm 🐛 is present at the start of turn | Give a pet +3/+3 |
+| milk | 🥛 | Stocked when a level 1 Cow 🐄 is purchased | Give a pet +1/+2 |
+| better milk | 🥛✨ | Stocked when a level 2 Cow 🐄 is purchased | Give a pet +2/+4 |
+| best milk | 🥛✨✨ | Stocked when a level 3 Cow 🐄 is purchased | Give a pet +3/+6 |
