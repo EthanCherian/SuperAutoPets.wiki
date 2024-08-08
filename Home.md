@@ -2,7 +2,7 @@
 
 This is my text-based recreation of the hit auto-battler Super Auto Pets, created by Team Wood Games. On this Wiki, I explain what Super Auto Pets is, how my version works, and the differences between my version and the official game. I also provide a handy guide as to the details of each pet and food item!
 
-To see these pages, look to the sidebar on the right, or consult the following links:
+To see these pages, see the sidebar on the right, or use the following links:
 
 [What is Super Auto Pets?](https://github.com/EthanCherian/SuperAutoPets/wiki/About-Super-Auto-Pets)
 
