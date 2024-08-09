@@ -94,7 +94,7 @@ Below are the details of all foods available for purchase in the shop.
 | cupcake | 🧁 | 2 | Give one pet +3/+3 until the end of battle. |
 | salad | 🥗 | 3 | Give two random pets +1/+1. |
 | garlic | 🧄 | 3 | Give one pet the Garlic perk: Take 2 less damage. |
-| canned food | 🥫 | 4 | **!!WIP!!** Give all current and future shop pets +1/+1. |
+| canned food | 🥫 | 4 | Give all current and future shop pets +1/+1. |
 | pear | 🍐 | 4 | Give one pet +2/+2. |
 | chili | 🌶 | 5 | Give one pet the Chili perk: Attack second enemy for 5 damage. |
 | chocolate | 🍫 | 5 | Give one pet 1 experience. |
