@@ -48,7 +48,7 @@ Astute viewers may notice that some icons don't actually match the animal's name
 | penguin | 🐧 | 4 | 1 | 3 | **End of turn**: give two level 2 and level 3 friends +1/+1 > +2/+2 > +3/+3. |
 | deer | 🦌 | 4 | 1 | 1 | **Faint**: Summon one 5/5 > 10/10 > 15/15 Bus 🚌 with Chili 🌶 perk. |
 | whale | 🐳 | 4 | 4 | 10 | **Start of battle**: Swallow nearest friend ahead and summon a new level 1 > 2 > 3 after fainting. |
-| parrot | 🦜 | 4 | 4 | 2 | **!!WIP!!** **End of turn**: Copy ability from nearest pet ahead as level 1 > 2 > 3 until end of battle. |
+| parrot | 🦜 | 4 | 4 | 2 | **End of turn**: Copy ability from nearest pet ahead as level 1 > 2 > 3 until end of battle. |
 | scorpion | 🦂 | 5 | 1 | 1 | **Summoned**: Gain Peanut 🥜 perk. |
 | crocodile | 🐊 | 5 | 8 | 4 | **Start of battle**: Deal 8 damage to the last enemy. Triggers 1 > 2 > 3 times. |
 | rhino | 🦏 | 5 | 6 | 9 | **Knock out**: Deal 4 > 8 > 12 damage to the first enemy. Double against Tier 1 pets. |
