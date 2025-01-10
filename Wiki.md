@@ -114,3 +114,4 @@ Some foods and perks cannot be purchased in the shop; these are outlined below.
 | milk | 🥛 | Stocked when a level 1 Cow 🐄 is purchased | Give a pet +1/+2 |
 | better milk | 🥛✨ | Stocked when a level 2 Cow 🐄 is purchased | Give a pet +2/+4 |
 | best milk | 🥛✨✨ | Stocked when a level 3 Cow 🐄 is purchased | Give a pet +3/+6 |
+| peanut | 🥜 | Attached to summoned Scorpion 🦂 | Knock out any pet attacked and hurt by this |
