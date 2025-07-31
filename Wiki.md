@@ -26,7 +26,7 @@ Astute viewers may notice that some icons don't actually match the animal's name
 | peacock | 🦚 | 2 | 2 | 5 | **Hurt**: Gain `[+4 > +8 > +12]` attack 👊. |
 | rat | 🐀 | 2 | 3 | 6 | **Faint**: Summon `[one > two > three]` 1/1 Dirty Rat(s) 🐁 up front for the opponent. |
 | snail | 🐌 | 2 | 2 | 2 | **End of turn**: If you lost last battle, give friends `[+1 > +2 > +3]` health 💖. |
-| spider | 🕷 | 2 | 2 | 2 | **Faint**: Summon a level 1 > level 2 > level 3 tier 3 pet at `[2/2 > 4/4 > 6/6]`. |
+| spider | 🕷 | 2 | 2 | 2 | **Faint**: Summon a `[level 1 > level 2 > level 3]` tier 3 pet at `[2/2 > 4/4 > 6/6]`. |
 | swan | 🦢 | 2 | 1 | 2 | **Start of turn**: Gain `[+1 > +2 > +3]` gold 💰. |
 | worm | 🐛 | 2 | 1 | 3 | **Start of turn**: Stock one 2-gold `[Apple > Better Apple > Best Apple]`. |
 | dodo | 🐦 | 3 | 4 | 2 | **Start of battle**: Give `[50% > 100% > 150%]` of attack 👊 to nearest friend ahead. |
@@ -115,3 +115,4 @@ Some foods and perks cannot be purchased in the shop; these are outlined below.
 | better milk | 🥛✨ | Stocked when a level 2 Cow 🐄 is purchased | Give a pet +2/+4 |
 | best milk | 🥛✨✨ | Stocked when a level 3 Cow 🐄 is purchased | Give a pet +3/+6 |
 | peanut | 🥜 | Attached to summoned Scorpion 🦂 | Knock out any pet attacked and hurt by this |
+| coconut | 🥥 | Attached to Gorilla 🦍 when hurt | Block all damage received, once |
